@@ -1,0 +1,15 @@
+pandas
+numpy
+requests
+python-dotenv
+
+sqlalchemy
+psycopg2-binary
+
+matplotlib
+seaborn
+
+jupyter
+pyyaml
+
+pytest
