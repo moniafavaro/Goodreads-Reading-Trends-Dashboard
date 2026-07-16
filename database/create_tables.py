@@ -1,6 +1,6 @@
 from pathlib import Path
 from sqlalchemy import text
-from connection import engine
+from database.connection import engine
 
 schema_path = Path(__file__).parent / "schema.sql"
 
