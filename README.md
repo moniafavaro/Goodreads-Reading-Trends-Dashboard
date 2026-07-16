@@ -1,6 +1,3 @@
-
-
-Readme · MD
 # Goodreads Reading Trends Dashboard
  
 An end-to-end data pipeline and dashboard project that extracts, cleans, and loads Goodreads book data into a PostgreSQL database, then analyzes reading trends (ratings, publishers, page counts, publication dates) through Jupyter, Excel, and Tableau.
