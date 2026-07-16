@@ -2,7 +2,7 @@ import csv
 from pathlib import Path
 
 def extract_books():
-    file_path = Path(__file__).parents[2] / "data" / "raw" / "goodreads_books.csv"
+    file_path = Path(__file__).parents[1] / "data" / "raw" / "goodreads_books.csv"
 
     expected_columns = 12
     books = []

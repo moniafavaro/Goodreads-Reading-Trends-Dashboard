@@ -1,7 +1,7 @@
-from pipeline.extract.extract_books import extract_books
-from pipeline.transform.transform_books import transform_books
-from pipeline.validation.validate_books import validate_books
-from pipeline.load.load_books import load_books
+from pipeline.extract import extract_books
+from pipeline.transform import transform_books
+from pipeline.validate import validate_books
+from pipeline.load import load_books
 
 def run_pipeline():
 
