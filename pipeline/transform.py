@@ -15,7 +15,7 @@ def transform_books(headers, books):
     )
 
     # Convert numeric columns
-    df["book_id"] = df["book_id"].astype(int)
+    df["book_id"] = pd.to_numeric(df["book_id"], errors="coerce")
     df["average_rating"] = pd.to_numeric(
         df["average_rating"],
         errors="coerce"
