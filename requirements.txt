@@ -1,15 +1,10 @@
+# core pipeline
 pandas
-numpy
-requests
-python-dotenv
-
 sqlalchemy
 psycopg2-binary
+python-dotenv
 
+# analysis (needed once you start the notebook)
 matplotlib
 seaborn
-
 jupyter
-pyyaml
-
-pytest
