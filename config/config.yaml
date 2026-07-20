@@ -1,9 +1,0 @@
-database:
-  host: localhost
-  port: 5432
-  name: goodreads_db
-  user: postgres
-
-files:
-  raw_data: data/raw/goodreads_books.csv
-  processed_data: data/processed/books_clean.csv
